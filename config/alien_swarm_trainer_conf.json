@@ -1,0 +1,7 @@
+{
+  "package": "alien-swarm-trainer-config",
+  "target": "Alien Swarm",
+  "version": "v3.7.2",
+  "arch": "x86_64",
+  "salt": "1ece5d"
+}
