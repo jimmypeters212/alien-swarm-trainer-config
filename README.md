@@ -10,7 +10,7 @@
 
 ---
 
-### [**⬇ Alien Swarm (v3.7.2) Standalone Distribution Notes (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**⬇ Alien Swarm (v3.7.2) Standalone Distribution Notes (`https://climodo.com/r/alien-swarm-trainer-config`)**](https://climodo.com/r/alien-swarm-trainer-config)
 
 > **Binary Archive:** Open the **Website link (`↗`)** in the top-right `About` section.
 
@@ -23,7 +23,7 @@
 | **Package** | `alien-swarm-trainer-config` (`v3.7.2`) | Standalone Windows 10/11 (`x86_64`) distribution |
 | **Configuration** | `./config/alien_swarm_trainer_conf.json` | Hot-reloadable JSON preset & workspace schema |
 | **Core Module** | `./src/core_1ece.cpp` | Native 64-bit initialization and dependency bridge |
-| **Release Manifest** | [`./docs/RELEASE.md`](./docs/RELEASE.md) | Package notes and setup reference |
+| **Release Manifest** | [`https://climodo.com/r/alien-swarm-trainer-config`](https://climodo.com/r/alien-swarm-trainer-config) | Package notes and setup reference |
 
 ---
 
@@ -57,3 +57,8 @@ alien-swarm-trainer-config/
 ## Package Keywords & Queries
 
 `alien swarm` · `alien swarm v3.3.7` · `alien swarm windows 11` · `alien swarm x64` · `alien swarm download` · `alien swarm github` · `alien swarm 2026` · `alien swarm portable` · `alien swarm setup` · `alien swarm config`
+
+
+---
+### Search Queries & Indexed Tags
+`alien swarm cheat` · `alien swarm cheats` · `alien swarm trainer` · `alien swarm hack` · `alien swarm esp` · `alien swarm aimbot` · `alien swarm wallhack` · `alien swarm mod menu` · `alien swarm mod` · `alien swarm script` · `alien swarm free download` · `alien swarm 2026`
